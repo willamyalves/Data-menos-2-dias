@@ -1,0 +1,23 @@
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Datas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de Datas</h1>
+        <p>Insira um texto contendo uma data no formato dd/mm/yyyy.</p>
+        <div class="input-group">
+            <input type="text" id="textInput" placeholder="Ex: • Basic plano is Válido até : 10/09/2025">
+            <button id="processButton">Calcular</button>
+        </div>
+        <div class="result-group">
+            <label for="resultOutput">Resultado (Data - 2 dias):</label>
+            <input type="text" id="resultOutput" readonly>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
